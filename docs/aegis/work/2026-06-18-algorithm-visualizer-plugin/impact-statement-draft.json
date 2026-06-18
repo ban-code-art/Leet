@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "affectedLayers": [
+    "extension, UI, animation engine, tracing, templates, AI settings, documentation"
+  ],
+  "owners": [
+    "implementation controller"
+  ],
+  "invariants": [
+    "Default offline operation; no code upload unless user enables AI; leetcode.cn only; template animation remains fallback"
+  ],
+  "compatBoundary": "Do not expand beyond leetcode.cn, JS/Python MVP, 10 representative templates, and optional AI enhancer",
+  "nonGoals": [
+    "Do not implement Hot100 full coverage in first execution pass"
+  ]
+}

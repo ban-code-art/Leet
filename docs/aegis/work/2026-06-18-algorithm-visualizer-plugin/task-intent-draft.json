@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "requestedOutcome": "Execute the approved implementation plan for the LeetCode algorithm visualization browser extension",
+  "scope": "Subagent-driven execution of the extension implementation plan, starting with repository baseline and isolated worktree setup",
+  "changeKinds": [
+    "feature"
+  ],
+  "riskHints": [
+    "Large multi-module browser extension with dependency installation, MV3 packaging, code execution sandboxing, and privacy boundaries"
+  ]
+}

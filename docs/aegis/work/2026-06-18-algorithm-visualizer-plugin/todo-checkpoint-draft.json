@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "taskId": "2026-06-18-algorithm-visualizer-plugin",
+  "currentTodo": "Set up Git baseline and isolated worktree, then dispatch Task 0 implementer",
+  "completedTodos": [],
+  "activeSlice": "execution setup",
+  "evidenceRefs": [],
+  "blockedOn": null,
+  "nextStep": "Initialize Git baseline and create ignored worktree directory",
+  "updatedAt": "2026-06-18"
+}

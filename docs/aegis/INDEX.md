@@ -15,3 +15,5 @@ Entries are workspace records, not authoritative runtime decisions.
 | 2026-06-18 | artifact | docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/impact-statement-draft.json | Algorithm Visualizer Plugin Implementation impact statement draft |
 | 2026-06-18 | artifact | docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/todo-checkpoint-draft.json | Algorithm Visualizer Plugin Implementation todo checkpoint draft |
 | 2026-06-18 | artifact | docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/drift-check-draft.json | Algorithm Visualizer Plugin Implementation drift check draft |
+| 2026-06-18 | artifact | docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/evidence-bundle-draft-git-baseline-init.json | 2026-06-18-algorithm-visualizer-plugin evidence git-baseline-init |
+| 2026-06-18 | artifact | docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/resume-state-hint.json | 2026-06-18-algorithm-visualizer-plugin resume state hint |

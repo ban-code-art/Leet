@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "artifactKey": "git-baseline-init",
+  "type": "command-output",
+  "source": "git init; git add .; git commit -m docs: add algorithm visualizer design and plan",
+  "summary": "Initialized local Git repository and committed design, implementation plan, Aegis workspace files, and .gitignore as baseline commit ee6ba7a",
+  "verifier": "commit output confirmed root commit ee6ba7a with 15 files"
+}

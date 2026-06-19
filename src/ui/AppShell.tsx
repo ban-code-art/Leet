@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react"
 
+import type { DegradationNotice } from "../shared/errors"
 import type { AnimationStep, ProblemContext } from "../shared/types"
 import type { ComplexitySummary } from "../templates/templateTypes"
 import { AnimationStage } from "./AnimationStage"
@@ -19,6 +20,7 @@ export type AppShellProps = {
   onOpenFullscreen?: () => void
   aiActive?: boolean
   aiInsight?: string
+  notice?: DegradationNotice
 }
 
 const fallbackStep: AnimationStep = {
@@ -40,6 +42,7 @@ export function AppShell({
   onOpenFullscreen,
   aiActive,
   aiInsight,
+  notice,
 }: AppShellProps) {
   const safeSteps = useMemo(() => (steps.length > 0 ? steps : [fallbackStep]), [steps])
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -86,6 +89,12 @@ export function AppShell({
         title={context.title}
         aiActive={aiActive}
       />
+      {notice ? (
+        <div className={`av-notice av-notice-${notice.severity}`} role="status">
+          <strong>{notice.title}</strong>
+          <span>{notice.detail}</span>
+        </div>
+      ) : null}
       <div className="av-main-grid">
         <div className="av-main-column">
           <AnimationStage step={currentStep} />

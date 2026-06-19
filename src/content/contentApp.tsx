@@ -2,6 +2,7 @@ import React from "react"
 import { createRoot } from "react-dom/client"
 
 import { findProblemBySlug } from "../registry/problemRegistry"
+import { adapterErrorToReason, describeDegradation, type DegradationNotice } from "../shared/errors"
 import type { AnimationStep, ProblemContext } from "../shared/types"
 import { generateNumberOfIslandsSteps } from "../templates/numberOfIslands"
 import { generateReverseLinkedListSteps } from "../templates/reverseLinkedList"
@@ -30,6 +31,7 @@ if (result.ok) {
         mode="overlay"
         steps={viewerModel.steps}
         templateStatus={viewerModel.templateStatus}
+        notice={viewerModel.notice}
         onOpenFullscreen={openFullscreen}
       />
     </React.StrictMode>,
@@ -132,8 +134,9 @@ function createPanelContent(contextResult: typeof result) {
     code.textContent = contextResult.context.code
     fragment.append(title, detail, code)
   } else {
-    title.textContent = "页面识别失败"
-    detail.textContent = contextResult.error.message
+    const notice = describeDegradation(adapterErrorToReason(contextResult.error.code))
+    title.textContent = notice.title
+    detail.textContent = notice.detail
     fragment.append(title, detail)
   }
 
@@ -145,22 +148,26 @@ function createViewerModel(context: ProblemContext): {
   complexity?: { time: string; space: string }
   steps: AnimationStep[]
   templateStatus: "ready" | "fallback" | "unsupported"
+  notice?: DegradationNotice
 } {
   const registryResult = findProblemBySlug(context.slug)
   if (!registryResult.ok) {
     return {
       steps: [fallbackStep(context, "This problem is not in the MVP template registry.")],
       templateStatus: "unsupported",
+      notice: describeDegradation("UNSUPPORTED_PROBLEM"),
     }
   }
 
   const metadata = registryResult.problem
   const steps = createTemplateSteps(context)
+  const isFallback = steps[0]?.id.startsWith("fallback") ?? false
   return {
     algorithmType: metadata.algorithmType,
     complexity: metadata.complexity,
     steps,
-    templateStatus: steps[0]?.id.startsWith("fallback") ? "fallback" : "ready",
+    templateStatus: isFallback ? "fallback" : "ready",
+    notice: isFallback ? describeDegradation("TEMPLATE_FALLBACK") : undefined,
   }
 }
 

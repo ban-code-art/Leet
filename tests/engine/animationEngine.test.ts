@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest"
 
-import { mergeTemplateWithTrace } from "../../src/engine/animationEngine"
+import { applyTraceResult, mergeTemplateWithTrace } from "../../src/engine/animationEngine"
 import { limitAnimationSteps } from "../../src/engine/stepLimiter"
 import type { AnimationStep, TraceEvent } from "../../src/shared/types"
+import type { TraceFailureReason } from "../../src/tracer/jsTrace"
 
 function step(id: string): AnimationStep {
   return {
@@ -49,5 +50,23 @@ describe("animation engine", () => {
     const limited = limitAnimationSteps([step("0"), step("1"), step("2"), step("3"), step("4")], 3)
 
     expect(limited.map((item) => item.id)).toEqual(["0", "1", "4"])
+  })
+
+  it("keeps template animation for every kind of trace failure", () => {
+    const templateSteps = [step("a"), step("b")]
+    const failures: TraceFailureReason[] = [
+      "TIMEOUT",
+      "RUNTIME_ERROR",
+      "INSTRUMENTATION_FAILED",
+      "OUTPUT_LIMIT",
+      "RUNTIME_LOAD_FAILED",
+      "TRACE_UNAVAILABLE",
+      "UNSUPPORTED_LANGUAGE",
+    ]
+
+    for (const reason of failures) {
+      const merged = applyTraceResult(templateSteps, { ok: false, reason, message: `failed: ${reason}` })
+      expect(merged).toEqual(templateSteps)
+    }
   })
 })

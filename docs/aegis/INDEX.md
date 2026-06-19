@@ -18,3 +18,4 @@ Entries are workspace records, not authoritative runtime decisions.
 | 2026-06-18 | artifact | docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/evidence-bundle-draft-git-baseline-init.json | 2026-06-18-algorithm-visualizer-plugin evidence git-baseline-init |
 | 2026-06-18 | artifact | docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/resume-state-hint.json | 2026-06-18-algorithm-visualizer-plugin resume state hint |
 | 2026-06-19 | artifact | docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/evidence-bundle-draft-task-0-baseline-green.json | 2026-06-18-algorithm-visualizer-plugin evidence task-0-baseline-green |
+| 2026-06-19 | artifact | docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/evidence-bundle-draft-task-1-adapter-green.json | 2026-06-18-algorithm-visualizer-plugin evidence task-1-adapter-green |

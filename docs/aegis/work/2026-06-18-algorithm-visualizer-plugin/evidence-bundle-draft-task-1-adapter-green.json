@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "artifactKey": "task-1-adapter-green",
+  "type": "command-verification",
+  "source": "npm run test -- tests/content/leetcodeAdapter.test.ts; npm run typecheck; npm run build; npm run test",
+  "summary": "Task 1 passed: adapter/mount target test 4 passed; full Vitest 2 files/5 tests passed; typecheck and Vite build exited 0.",
+  "verifier": "Codex 2026-06-19"
+}

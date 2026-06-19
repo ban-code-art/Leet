@@ -17,3 +17,11 @@ No evidence has been recorded yet.
 - Source: npm run typecheck; npm run test; npm run build; dist listing
 - Summary: Task 0 baseline passed: typecheck exited 0; Vitest 1 file/1 test passed; Vite build exited 0 and produced dist/manifest.json.
 - Verifier: Codex 2026-06-19
+
+## EvidenceBundleDraft
+
+- Artifact key: task-1-adapter-green
+- Type: command-verification
+- Source: npm run test -- tests/content/leetcodeAdapter.test.ts; npm run typecheck; npm run build; npm run test
+- Summary: Task 1 passed: adapter/mount target test 4 passed; full Vitest 2 files/5 tests passed; typecheck and Vite build exited 0.
+- Verifier: Codex 2026-06-19

@@ -1,15 +1,15 @@
 {
   "schemaVersion": "aegis.schema.v0",
   "taskId": "2026-06-18-algorithm-visualizer-plugin",
-  "currentTodo": "Task 1: Page Adapter and Content-Script Entry",
+  "currentTodo": "Task 2: Problem Registry and MVP Template Contracts",
   "completedTodos": [
-    "Task 0: Repository and Dependency Baseline verified with typecheck, test, build, and dist manifest check."
+    "Task 1: Page Adapter and Content-Script Entry verified with target test, full test, typecheck, and build."
   ],
-  "activeSlice": "Task 1 baseline test setup",
+  "activeSlice": "Task 2 registry contract tests",
   "evidenceRefs": [
-    "task-0-baseline-green"
+    "task-1-adapter-green"
   ],
   "blockedOn": null,
-  "nextStep": "Write leetcodeAdapter fixture/test, verify red, then implement defensive adapter and Shadow DOM mount root.",
+  "nextStep": "Write registry/template contract tests for the 10 MVP slugs, verify RED, then implement registry and template interfaces.",
   "updatedAt": "2026-06-19"
 }

@@ -45,3 +45,23 @@
 - New risk signals:
 - Task 1 must avoid hard-coded UI assumptions outside leetcodeAdapter.
 - Advisory decision: continue
+
+## DriftCheckDraft
+
+- Scope status: Still executing approved Task 1 only: LeetCode page adapter, Shadow DOM mount root, and content-script entry.
+- Compatibility status: DOM assumptions remain inside leetcodeAdapter/mountOverlay; manifest remains matched to leetcode.cn/problems/*; unsupported languages return typed recoverable errors.
+- Retirement status: No old adapter existed; minimal Task 0 hidden root path replaced by Shadow DOM mount owner.
+- New risk signals:
+- Fixture covers representative selectors, but real LeetCode DOM still requires later manual browser validation.
+- Advisory decision: continue
+
+## Checkpoint Update
+
+- Current todo: Task 2: Problem Registry and MVP Template Contracts
+- Active slice: Task 2 registry contract tests
+- Completed todos:
+- Task 1: Page Adapter and Content-Script Entry verified with target test, full test, typecheck, and build.
+- Evidence refs:
+- task-1-adapter-green
+- Blocked on: none
+- Next step: Write registry/template contract tests for the 10 MVP slugs, verify RED, then implement registry and template interfaces.

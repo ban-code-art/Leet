@@ -5,11 +5,11 @@
   "baselineRefs": [
     "docs/aegis/plans/2026-06-18-algorithm-visualizer-plugin-implementation.md"
   ],
-  "scopeStatus": "Still executing approved plan; Task 0 established TypeScript/Vite/MV3 baseline only.",
-  "compatStatus": "Compatibility boundaries unchanged: leetcode.cn-only, offline-first, JS/Python MVP, optional AI disabled by default.",
-  "retirementStatus": "No old implementation exists; template fallback track remains explicit.",
+  "scopeStatus": "Still executing approved Task 1 only: LeetCode page adapter, Shadow DOM mount root, and content-script entry.",
+  "compatStatus": "DOM assumptions remain inside leetcodeAdapter/mountOverlay; manifest remains matched to leetcode.cn/problems/*; unsupported languages return typed recoverable errors.",
+  "retirementStatus": "No old adapter existed; minimal Task 0 hidden root path replaced by Shadow DOM mount owner.",
   "newRiskSignals": [
-    "Task 1 must avoid hard-coded UI assumptions outside leetcodeAdapter."
+    "Fixture covers representative selectors, but real LeetCode DOM still requires later manual browser validation."
   ],
   "decision": "continue"
 }

@@ -2,9 +2,9 @@
   "schemaVersion": "aegis.schema.v0",
   "taskId": "2026-06-18-algorithm-visualizer-plugin",
   "lastCheckpointRef": "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/todo-checkpoint-draft.json",
-  "resumeInstruction": "Resume in D:\\CCguiPlay\\Sun\\.worktrees\\algorithm-visualizer-plugin on branch feature/algorithm-visualizer-plugin; Task 0 is ready to commit or already committed depending on git log.",
+  "resumeInstruction": "Resume in D:\\CCguiPlay\\Sun\\.worktrees\\algorithm-visualizer-plugin on branch feature/algorithm-visualizer-plugin; Task 1 is ready to commit or already committed depending on git log.",
   "knownPartialWork": [
-    "Task 0: Repository and Dependency Baseline verified with typecheck, test, build, and dist manifest check."
+    "Task 1: Page Adapter and Content-Script Entry verified with target test, full test, typecheck, and build."
   ],
   "mustReadBeforeContinuing": [
     "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/10-intent.md",

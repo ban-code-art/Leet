@@ -15,6 +15,7 @@ export type TraceFailureReason =
   | "RUNTIME_ERROR"
   | "INSTRUMENTATION_FAILED"
   | "OUTPUT_LIMIT"
+  | "RUNTIME_LOAD_FAILED"
   | "TRACE_UNAVAILABLE"
 
 /** Public request handed to the trace controller. */

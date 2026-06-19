@@ -32,6 +32,9 @@ function inProcessWorkerFactory(): () => TraceWorkerLike {
       onerror: null,
       postMessage(request) {
         queueMicrotask(() => {
+          if (request.type !== "RUN_JS_TRACE") {
+            return
+          }
           const response = executeJsTrace(request)
           worker.onmessage?.({ data: response })
         })

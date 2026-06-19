@@ -5,11 +5,11 @@
   "baselineRefs": [
     "docs/aegis/plans/2026-06-18-algorithm-visualizer-plugin-implementation.md"
   ],
-  "scopeStatus": "Still executing approved Task 2 only: MVP registry and template contract metadata.",
-  "compatStatus": "Registry is the source of truth for 10 MVP slugs; supported languages remain JavaScript/Python; unsupported slug returns typed result.",
-  "retirementStatus": "No old registry existed; no fallback path added.",
+  "scopeStatus": "Still executing approved Task 3 only: animation engine core, step limiter, and first three templates.",
+  "compatStatus": "AnimationStep contract unchanged; registry metadata remains source of truth; template fallback path remains explicit.",
+  "retirementStatus": "No old engine existed; no duplicate animation owner added.",
   "newRiskSignals": [
-    "Task 3 must consume registry/template contracts without duplicating slug metadata."
+    "Task 4 UI must consume AnimationStep without depending on template internals."
   ],
   "decision": "continue"
 }

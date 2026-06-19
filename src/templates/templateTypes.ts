@@ -27,11 +27,9 @@ export type ProblemMetadata = {
   complexity: ComplexitySummary
 }
 
-export type TemplateInput = {
-  sampleInput: string
-}
+export type TemplateInput = Record<string, unknown>
 
-export type ProblemTemplate = {
+export type ProblemTemplate<TInput extends TemplateInput = TemplateInput> = {
   id: ProblemTemplateId
-  generateSteps(input: TemplateInput): AnimationStep[]
+  generateSteps(input: TInput): AnimationStep[]
 }

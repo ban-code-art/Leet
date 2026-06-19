@@ -33,3 +33,11 @@ No evidence has been recorded yet.
 - Source: npm run test -- tests/registry/problemRegistry.test.ts; npm run typecheck; npm run test; npm run build
 - Summary: Task 2 passed: registry target test 4 passed; full Vitest 3 files/9 tests passed; typecheck and build exited 0.
 - Verifier: Codex 2026-06-19
+
+## EvidenceBundleDraft
+
+- Artifact key: task-3-engine-green
+- Type: command-verification
+- Source: npm run test -- tests/engine/animationEngine.test.ts tests/templates/mvpTemplates.test.ts; npm run typecheck; npm run test; npm run build
+- Summary: Task 3 passed: engine/template target tests 2 files/5 tests passed; full Vitest 5 files/14 tests passed; typecheck and build exited 0.
+- Verifier: Codex 2026-06-19

@@ -85,3 +85,23 @@
 - New risk signals:
 - Task 3 must consume registry/template contracts without duplicating slug metadata.
 - Advisory decision: continue
+
+## DriftCheckDraft
+
+- Scope status: Still executing approved Task 3 only: animation engine core, step limiter, and first three templates.
+- Compatibility status: AnimationStep contract unchanged; registry metadata remains source of truth; template fallback path remains explicit.
+- Retirement status: No old engine existed; no duplicate animation owner added.
+- New risk signals:
+- Task 4 UI must consume AnimationStep without depending on template internals.
+- Advisory decision: continue
+
+## Checkpoint Update
+
+- Current todo: Task 4: Viewer UI Shell and Playback Controls
+- Active slice: Task 4 playback controls RED test
+- Completed todos:
+- Task 3: Animation Engine Core verified with target tests, full test, typecheck, and build.
+- Evidence refs:
+- task-3-engine-green
+- Blocked on: none
+- Next step: Write PlaybackControls test for 3 fake steps and state transitions, verify RED, then implement viewer shell, playback reducer/control surface, overlay panel, and fullscreen reuse.

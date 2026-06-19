@@ -41,3 +41,11 @@ No evidence has been recorded yet.
 - Source: npm run test -- tests/engine/animationEngine.test.ts tests/templates/mvpTemplates.test.ts; npm run typecheck; npm run test; npm run build
 - Summary: Task 3 passed: engine/template target tests 2 files/5 tests passed; full Vitest 5 files/14 tests passed; typecheck and build exited 0.
 - Verifier: Codex 2026-06-19
+
+## EvidenceBundleDraft
+
+- Artifact key: task-4-viewer-green
+- Type: command-and-browser-verification
+- Source: npm run test -- tests/ui/playbackControls.test.tsx; npm run test; npm run build; Chrome DevTools at http://127.0.0.1:5174/fullscreen.html
+- Summary: Task 4 passed: PlaybackControls target test passed; full Vitest 6 files/15 tests passed; build exited 0; browser check confirmed fullscreen page renders controls/panels, reset returns to step 1 paused, final step stops on Auto, and no horizontal overflow.
+- Verifier: Codex 2026-06-19

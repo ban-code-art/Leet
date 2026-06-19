@@ -20,7 +20,7 @@
   },
   "web_accessible_resources": [
     {
-      "resources": ["index.html", "assets/*.js", "assets/*.css"],
+      "resources": ["fullscreen.html", "index.html", "assets/*.js", "assets/*.css"],
       "matches": ["https://leetcode.cn/problems/*"]
     }
   ]

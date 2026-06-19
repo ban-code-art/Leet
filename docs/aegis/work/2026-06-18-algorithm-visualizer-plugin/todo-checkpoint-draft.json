@@ -1,15 +1,15 @@
 {
   "schemaVersion": "aegis.schema.v0",
   "taskId": "2026-06-18-algorithm-visualizer-plugin",
-  "currentTodo": "Task 4: Viewer UI Shell and Playback Controls",
+  "currentTodo": "Task 5: JavaScript Trace Worker and Integration",
   "completedTodos": [
-    "Task 3: Animation Engine Core verified with target tests, full test, typecheck, and build."
+    "Task 4: Viewer UI Shell and Playback Controls verified with UI target test, full test, build, and browser fullscreen check."
   ],
-  "activeSlice": "Task 4 playback controls RED test",
+  "activeSlice": "Task 5 trace controller RED test",
   "evidenceRefs": [
-    "task-3-engine-green"
+    "task-4-viewer-green"
   ],
   "blockedOn": null,
-  "nextStep": "Write PlaybackControls test for 3 fake steps and state transitions, verify RED, then implement viewer shell, playback reducer/control surface, overlay panel, and fullscreen reuse.",
+  "nextStep": "Write trace controller tests for simple JS solution, timeout failure, and template fallback when trace fails; verify RED before implementing worker/controller/guards.",
   "updatedAt": "2026-06-19"
 }

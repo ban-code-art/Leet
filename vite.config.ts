@@ -8,7 +8,8 @@ export default defineConfig({
     sourcemap: true,
     rollupOptions: {
       input: {
-        fullscreen: "index.html",
+        index: "index.html",
+        fullscreen: "fullscreen.html",
         content: "src/content/contentApp.tsx",
         background: "src/background/serviceWorker.ts",
       },

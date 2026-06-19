@@ -1,24 +1,8 @@
 import React from "react"
 import { createRoot } from "react-dom/client"
 
-import type { ProblemContext } from "../shared/types"
-
-const placeholderProblem: ProblemContext = {
-  problemId: "0",
-  slug: "baseline",
-  title: "Algorithm Visualizer",
-  language: "javascript",
-  code: "",
-  sampleInput: "",
-}
-
-function App() {
-  return (
-    <main aria-label="Algorithm visualizer">
-      <h1>{placeholderProblem.title}</h1>
-    </main>
-  )
-}
+import { FullscreenApp } from "../ui/FullscreenApp"
+import "../ui/viewer.css"
 
 const root = document.getElementById("root")
 
@@ -28,6 +12,6 @@ if (!root) {
 
 createRoot(root).render(
   <React.StrictMode>
-    <App />
+    <FullscreenApp />
   </React.StrictMode>,
 )

@@ -105,3 +105,23 @@
 - task-3-engine-green
 - Blocked on: none
 - Next step: Write PlaybackControls test for 3 fake steps and state transitions, verify RED, then implement viewer shell, playback reducer/control surface, overlay panel, and fullscreen reuse.
+
+## DriftCheckDraft
+
+- Scope status: Still executing approved Task 4 only: viewer shell, playback controls, overlay, and fullscreen page.
+- Compatibility status: UI consumes AnimationStep and metadata contracts; Shadow DOM overlay remains isolated; fullscreen uses shared components; manifest still leetcode.cn-scoped.
+- Retirement status: Task 1 minimal DOM panel replaced by React AppShell inside the same Shadow DOM owner.
+- New risk signals:
+- Task 5 trace controller must remain best-effort and must not block AppShell template playback.
+- Advisory decision: continue
+
+## Checkpoint Update
+
+- Current todo: Task 5: JavaScript Trace Worker and Integration
+- Active slice: Task 5 trace controller RED test
+- Completed todos:
+- Task 4: Viewer UI Shell and Playback Controls verified with UI target test, full test, build, and browser fullscreen check.
+- Evidence refs:
+- task-4-viewer-green
+- Blocked on: none
+- Next step: Write trace controller tests for simple JS solution, timeout failure, and template fallback when trace fails; verify RED before implementing worker/controller/guards.

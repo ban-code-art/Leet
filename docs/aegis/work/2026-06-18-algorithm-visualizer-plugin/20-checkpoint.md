@@ -65,3 +65,23 @@
 - task-1-adapter-green
 - Blocked on: none
 - Next step: Write registry/template contract tests for the 10 MVP slugs, verify RED, then implement registry and template interfaces.
+
+## Checkpoint Update
+
+- Current todo: Task 3: Animation Engine Core
+- Active slice: Task 3 engine and first template tests
+- Completed todos:
+- Task 2: Problem Registry and MVP Template Contracts verified with registry test, full test, typecheck, and build.
+- Evidence refs:
+- task-2-registry-green
+- Blocked on: none
+- Next step: Write engine/template tests for Two Sum, Reverse Linked List, and Number of Islands with fixture inputs, verify RED, then implement template interface, first 3 templates, mergeTemplateWithTrace, and step limiter.
+
+## DriftCheckDraft
+
+- Scope status: Still executing approved Task 2 only: MVP registry and template contract metadata.
+- Compatibility status: Registry is the source of truth for 10 MVP slugs; supported languages remain JavaScript/Python; unsupported slug returns typed result.
+- Retirement status: No old registry existed; no fallback path added.
+- New risk signals:
+- Task 3 must consume registry/template contracts without duplicating slug metadata.
+- Advisory decision: continue

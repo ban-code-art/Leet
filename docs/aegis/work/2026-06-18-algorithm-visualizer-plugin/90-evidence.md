@@ -25,3 +25,11 @@ No evidence has been recorded yet.
 - Source: npm run test -- tests/content/leetcodeAdapter.test.ts; npm run typecheck; npm run build; npm run test
 - Summary: Task 1 passed: adapter/mount target test 4 passed; full Vitest 2 files/5 tests passed; typecheck and Vite build exited 0.
 - Verifier: Codex 2026-06-19
+
+## EvidenceBundleDraft
+
+- Artifact key: task-2-registry-green
+- Type: command-verification
+- Source: npm run test -- tests/registry/problemRegistry.test.ts; npm run typecheck; npm run test; npm run build
+- Summary: Task 2 passed: registry target test 4 passed; full Vitest 3 files/9 tests passed; typecheck and build exited 0.
+- Verifier: Codex 2026-06-19

@@ -5,11 +5,11 @@
   "baselineRefs": [
     "docs/aegis/plans/2026-06-18-algorithm-visualizer-plugin-implementation.md"
   ],
-  "scopeStatus": "Still executing approved Task 1 only: LeetCode page adapter, Shadow DOM mount root, and content-script entry.",
-  "compatStatus": "DOM assumptions remain inside leetcodeAdapter/mountOverlay; manifest remains matched to leetcode.cn/problems/*; unsupported languages return typed recoverable errors.",
-  "retirementStatus": "No old adapter existed; minimal Task 0 hidden root path replaced by Shadow DOM mount owner.",
+  "scopeStatus": "Still executing approved Task 2 only: MVP registry and template contract metadata.",
+  "compatStatus": "Registry is the source of truth for 10 MVP slugs; supported languages remain JavaScript/Python; unsupported slug returns typed result.",
+  "retirementStatus": "No old registry existed; no fallback path added.",
   "newRiskSignals": [
-    "Fixture covers representative selectors, but real LeetCode DOM still requires later manual browser validation."
+    "Task 3 must consume registry/template contracts without duplicating slug metadata."
   ],
   "decision": "continue"
 }

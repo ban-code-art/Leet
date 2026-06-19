@@ -1,15 +1,19 @@
 {
   "schemaVersion": "aegis.schema.v0",
   "taskId": "2026-06-18-algorithm-visualizer-plugin",
-  "lastCheckpointRef": "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/todo-checkpoint-draft.json",
-  "resumeInstruction": "Resume in D:\\CCguiPlay\\Sun\\.worktrees\\algorithm-visualizer-plugin on branch feature/algorithm-visualizer-plugin; Task 4 is ready to commit or already committed depending on git log.",
+  "lastCheckpointRef": "docs/aegis/baseline/2026-06-18-extension-baseline.md",
+  "resumeInstruction": "MVP plan (Tasks 0-10) complete on branch feature/algorithm-visualizer-plugin in D:\\CCguiPlay\\Sun\\.worktrees\\algorithm-visualizer-plugin. typecheck/test(55)/build all green. Branch is not merged to main. Next work is post-MVP follow-ups listed in the baseline doc.",
   "knownPartialWork": [
-    "Task 4: Viewer UI Shell and Playback Controls verified with UI target test, full test, build, and browser fullscreen check."
+    "Live JS/Python trace is not yet wired into the content overlay; controller + workers exist and are unit-tested, overlay plays template animation by default.",
+    "Pyodide indexURL / worker resource loading needs verification inside a real packaged extension.",
+    "AI configuration UI is not built; storage layer and background permission flow are in place."
   ],
   "mustReadBeforeContinuing": [
-    "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/10-intent.md",
-    "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/20-checkpoint.md",
-    "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/todo-checkpoint-draft.json"
+    "docs/aegis/baseline/2026-06-18-extension-baseline.md",
+    "docs/manual-test-checklist.md",
+    "docs/aegis/plans/2026-06-18-algorithm-visualizer-plugin-implementation.md"
   ],
-  "unsafeToAssume": []
+  "unsafeToAssume": [
+    "Do not assume the feature branch is merged or pushed; it is local only."
+  ]
 }

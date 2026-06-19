@@ -125,3 +125,27 @@
 - task-4-viewer-green
 - Blocked on: none
 - Next step: Write trace controller tests for simple JS solution, timeout failure, and template fallback when trace fails; verify RED before implementing worker/controller/guards.
+
+## Checkpoint Update — MVP Plan Complete
+
+- Current todo: none — Tasks 0 through 10 implemented and committed on `feature/algorithm-visualizer-plugin`.
+- Completed todos:
+- Task 5: JavaScript trace worker (acorn instrumentation, step budget, timeout, fail-closed engine overlay) — committed `aa1c126`.
+- Task 6: Python Pyodide tracer (sys.settrace harness, status events, lazy load, Vite static copy of core assets) — committed `b0863ed`.
+- Task 7: completed all 10 MVP templates + central `templateRegistry`; overlay animates any registered slug — committed `36578ee`.
+- Task 8: optional AI explainer (default-off, offline fallback, code only on opt-in) + background proxy/permission flow — committed `3a64efc`.
+- Task 9: unified degradation model (`src/shared/errors.ts`), AppShell notice banner, manual QA checklist — committed `ed84795`.
+- Task 10: README, package metadata, extension baseline doc — committed `52ba7a7`.
+- Evidence refs:
+- Final verification: `npm run typecheck` exit 0; `npm run test` 11 files / 55 tests passed; `npm run build` exit 0 with `dist/pyodide/` populated.
+- See `docs/aegis/baseline/2026-06-18-extension-baseline.md`.
+- Blocked on: none.
+- Next step (post-MVP): wire live trace into the overlay; verify Pyodide loading in a packaged extension; build the AI settings UI. Branch is not merged or pushed.
+
+## DriftCheckDraft
+
+- Scope status: Within approved plan; all 11 tasks delivered. `acorn`/`acorn-walk` added as dependencies for JS instrumentation (proportionate to Task 5).
+- Compatibility status: Offline-first, leetcode.cn-only, JS/Python MVP, optional default-off AI, template-led with trace fallback — all preserved.
+- Retirement status: No old implementation removed; template animation remains the trace-failure fallback as planned.
+- New risk signals: none beyond the documented post-MVP follow-ups.
+- Advisory decision: complete

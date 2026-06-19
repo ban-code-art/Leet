@@ -6,6 +6,7 @@ import type { AnimationStep, ProblemContext } from "../shared/types"
 import { generateNumberOfIslandsSteps } from "../templates/numberOfIslands"
 import { generateReverseLinkedListSteps } from "../templates/reverseLinkedList"
 import { generateTwoSumSteps } from "../templates/twoSum"
+import { getTemplateEntry } from "../templates/templateRegistry"
 import { AppShell } from "../ui/AppShell"
 import viewerStyles from "../ui/viewer.css?inline"
 import { readProblemContext } from "./leetcodeAdapter"
@@ -180,6 +181,12 @@ function createTemplateSteps(context: ProblemContext): AnimationStep[] {
         ["1", "0", "1"],
       ],
     })
+  }
+
+  // Any other registered MVP problem animates from its template's sample input.
+  const entry = getTemplateEntry(context.templateId ?? context.slug)
+  if (entry) {
+    return entry.buildDefaultSteps()
   }
 
   return [fallbackStep(context, "The template is registered, but its animation will be added in the MVP template completion pass.")]

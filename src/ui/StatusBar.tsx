@@ -7,9 +7,10 @@ export type StatusBarProps = {
   mode: "overlay" | "fullscreen"
   algorithmType?: string
   templateStatus: "ready" | "fallback" | "unsupported"
+  aiActive?: boolean
 }
 
-export function StatusBar({ title, problemId, language, mode, algorithmType, templateStatus }: StatusBarProps) {
+export function StatusBar({ title, problemId, language, mode, algorithmType, templateStatus, aiActive }: StatusBarProps) {
   return (
     <header className="av-status">
       <div>
@@ -21,7 +22,7 @@ export function StatusBar({ title, problemId, language, mode, algorithmType, tem
         <span>{mode === "overlay" ? "Overlay" : "Fullscreen"}</span>
         <span>{algorithmType ?? "General"}</span>
         <span>{templateStatus}</span>
-        <span>AI off</span>
+        <span>{aiActive ? "AI on" : "AI off"}</span>
       </div>
     </header>
   )

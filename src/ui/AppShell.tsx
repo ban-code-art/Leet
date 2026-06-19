@@ -17,6 +17,8 @@ export type AppShellProps = {
   complexity?: ComplexitySummary
   templateStatus: "ready" | "fallback" | "unsupported"
   onOpenFullscreen?: () => void
+  aiActive?: boolean
+  aiInsight?: string
 }
 
 const fallbackStep: AnimationStep = {
@@ -36,6 +38,8 @@ export function AppShell({
   complexity,
   templateStatus,
   onOpenFullscreen,
+  aiActive,
+  aiInsight,
 }: AppShellProps) {
   const safeSteps = useMemo(() => (steps.length > 0 ? steps : [fallbackStep]), [steps])
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -80,6 +84,7 @@ export function AppShell({
         problemId={context.problemId}
         templateStatus={templateStatus}
         title={context.title}
+        aiActive={aiActive}
       />
       <div className="av-main-grid">
         <div className="av-main-column">
@@ -103,7 +108,7 @@ export function AppShell({
         <div className="av-side-column">
           <CodePanel activeLine={currentStep.codeLine} code={context.code} />
           <VariablePanel variables={currentStep.variables} />
-          <ComplexityPanel complexity={complexity} />
+          <ComplexityPanel complexity={complexity} aiInsight={aiInsight} />
         </div>
       </div>
     </main>

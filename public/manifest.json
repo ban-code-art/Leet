@@ -3,7 +3,8 @@
   "name": "Algorithm Visualizer",
   "version": "0.0.0",
   "description": "Algorithm visualization helper for LeetCode CN problems.",
-  "permissions": [],
+  "permissions": ["storage"],
+  "optional_host_permissions": ["https://*/*"],
   "background": {
     "service_worker": "assets/background.js",
     "type": "module"

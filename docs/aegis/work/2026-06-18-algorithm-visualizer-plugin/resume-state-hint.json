@@ -2,16 +2,14 @@
   "schemaVersion": "aegis.schema.v0",
   "taskId": "2026-06-18-algorithm-visualizer-plugin",
   "lastCheckpointRef": "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/todo-checkpoint-draft.json",
-  "resumeInstruction": "Resume by reading docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/20-checkpoint.md, then create selected worktree location and continue Task 0",
+  "resumeInstruction": "Resume in D:\\CCguiPlay\\Sun\\.worktrees\\algorithm-visualizer-plugin on branch feature/algorithm-visualizer-plugin; Task 0 is ready to commit or already committed depending on git log.",
   "knownPartialWork": [
-    "Created design doc, implementation plan, Aegis workspace, long-task work record, .gitignore, and initial Git baseline commit"
+    "Task 0: Repository and Dependency Baseline verified with typecheck, test, build, and dist manifest check."
   ],
   "mustReadBeforeContinuing": [
     "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/10-intent.md",
     "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/20-checkpoint.md",
     "docs/aegis/work/2026-06-18-algorithm-visualizer-plugin/todo-checkpoint-draft.json"
   ],
-  "unsafeToAssume": [
-    "Do not assume worktree directory when neither local worktree directory nor CLAUDE.md preference exists"
-  ]
+  "unsafeToAssume": []
 }

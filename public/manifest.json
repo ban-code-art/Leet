@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Algorithm Visualizer",
+  "version": "0.0.0",
+  "description": "Algorithm visualization helper for LeetCode CN problems.",
+  "permissions": [],
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.cn/problems/*"],
+      "js": ["assets/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Algorithm Visualizer"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["index.html", "assets/*.js", "assets/*.css"],
+      "matches": ["https://leetcode.cn/problems/*"]
+    }
+  ]
+}

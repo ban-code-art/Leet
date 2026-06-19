@@ -25,3 +25,23 @@
 - New risk signals:
 - Worktree directory selection required before isolated execution
 - Advisory decision: pause-for-user
+
+## Checkpoint Update
+
+- Current todo: Task 1: Page Adapter and Content-Script Entry
+- Active slice: Task 1 baseline test setup
+- Completed todos:
+- Task 0: Repository and Dependency Baseline verified with typecheck, test, build, and dist manifest check.
+- Evidence refs:
+- task-0-baseline-green
+- Blocked on: none
+- Next step: Write leetcodeAdapter fixture/test, verify red, then implement defensive adapter and Shadow DOM mount root.
+
+## DriftCheckDraft
+
+- Scope status: Still executing approved plan; Task 0 established TypeScript/Vite/MV3 baseline only.
+- Compatibility status: Compatibility boundaries unchanged: leetcode.cn-only, offline-first, JS/Python MVP, optional AI disabled by default.
+- Retirement status: No old implementation exists; template fallback track remains explicit.
+- New risk signals:
+- Task 1 must avoid hard-coded UI assumptions outside leetcodeAdapter.
+- Advisory decision: continue

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "artifactKey": "task-0-baseline-green",
+  "type": "command-verification",
+  "source": "npm run typecheck; npm run test; npm run build; dist listing",
+  "summary": "Task 0 baseline passed: typecheck exited 0; Vitest 1 file/1 test passed; Vite build exited 0 and produced dist/manifest.json.",
+  "verifier": "Codex 2026-06-19"
+}

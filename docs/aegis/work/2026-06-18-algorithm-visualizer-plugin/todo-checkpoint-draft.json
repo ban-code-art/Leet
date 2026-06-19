@@ -1,15 +1,15 @@
 {
   "schemaVersion": "aegis.schema.v0",
   "taskId": "2026-06-18-algorithm-visualizer-plugin",
-  "currentTodo": "Choose and create isolated Git worktree, then dispatch Task 0 implementer",
+  "currentTodo": "Task 1: Page Adapter and Content-Script Entry",
   "completedTodos": [
-    "Created design doc, implementation plan, Aegis workspace, long-task work record, .gitignore, and initial Git baseline commit"
+    "Task 0: Repository and Dependency Baseline verified with typecheck, test, build, and dist manifest check."
   ],
-  "activeSlice": "worktree setup",
+  "activeSlice": "Task 1 baseline test setup",
   "evidenceRefs": [
-    "git-baseline-init"
+    "task-0-baseline-green"
   ],
-  "blockedOn": "User must choose worktree directory because no .worktrees/worktrees directory or CLAUDE.md preference existed before setup",
-  "nextStep": "Ask user to choose .worktrees/ or global Aegis worktree location",
-  "updatedAt": "2026-06-18"
+  "blockedOn": null,
+  "nextStep": "Write leetcodeAdapter fixture/test, verify red, then implement defensive adapter and Shadow DOM mount root.",
+  "updatedAt": "2026-06-19"
 }

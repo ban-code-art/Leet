@@ -9,3 +9,11 @@ No evidence has been recorded yet.
 - Source: git init; git add .; git commit -m docs: add algorithm visualizer design and plan
 - Summary: Initialized local Git repository and committed design, implementation plan, Aegis workspace files, and .gitignore as baseline commit ee6ba7a
 - Verifier: commit output confirmed root commit ee6ba7a with 15 files
+
+## EvidenceBundleDraft
+
+- Artifact key: task-0-baseline-green
+- Type: command-verification
+- Source: npm run typecheck; npm run test; npm run build; dist listing
+- Summary: Task 0 baseline passed: typecheck exited 0; Vitest 1 file/1 test passed; Vite build exited 0 and produced dist/manifest.json.
+- Verifier: Codex 2026-06-19

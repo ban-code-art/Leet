@@ -4,11 +4,12 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
-  "description": "",
+  "description": "Manifest V3 browser extension that visualizes algorithm solutions for leetcode.cn problems, offline-first with optional AI explanations.",
   "dependencies": {
     "acorn": "^8.17.0",
     "acorn-walk": "^8.3.5",
